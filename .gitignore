@@ -1,0 +1,52 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter and editor metadata
+.ipynb_checkpoints/
+.idea/
+.vscode/
+*.code-workspace
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+credentials*.json
+service-account*.json
+*.pem
+*.key
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# TrashNet archives and extracted data
+dataset-resized.zip
+trashnet_raw/
+dataset-resized/
+dataset_split/
+
+# MVTec AD archives and extracted data
+mvtec_anomaly_detection.tar.xz
+*.tar.xz
+mvtec_ad/
+mvtec_anomaly_detection/
+
+# Generated training artifacts and temporary outputs
+runs/
+outputs/
+wandb/
+lightning_logs/
+*.tmp
+*.temp
+*.log
+
+# Keep the approved trained checkpoint, notebooks, paper, and figures tracked.
